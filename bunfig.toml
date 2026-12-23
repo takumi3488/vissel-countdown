@@ -1,0 +1,9 @@
+[fmt]
+semi = false
+singleQuote = true
+ignorePatterns = [
+  # Renovate configuration (renovate.json5 is distributed by Terraform)
+  "renovate.json",
+  "renovate.json5",
+  "**/*.md",
+]
